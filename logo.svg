@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <rect width="1080" height="1080" fill="#FFC72C"/>
+  <!-- speed lines -->
+  <g stroke="#F59E0B" stroke-width="22" stroke-linecap="round">
+    <line x1="70" y1="430" x2="170" y2="430"/>
+    <line x1="40" y1="560" x2="150" y2="560"/>
+    <line x1="70" y1="690" x2="170" y2="690"/>
+  </g>
+  <!-- feet -->
+  <g stroke="#1F2440" stroke-width="44" stroke-linecap="round">
+    <line x1="400" y1="850" x2="340" y2="930"/>
+    <line x1="700" y1="850" x2="760" y2="930"/>
+  </g>
+  <!-- bells -->
+  <g fill="#D92B3A" stroke="#1F2440" stroke-width="20">
+    <circle cx="335" cy="285" r="105"/>
+    <circle cx="765" cy="285" r="105"/>
+  </g>
+  <!-- hammer -->
+  <line x1="550" y1="250" x2="550" y2="180" stroke="#1F2440" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="550" cy="165" r="34" fill="#1F2440"/>
+  <!-- body -->
+  <circle cx="550" cy="580" r="335" fill="#F04452" stroke="#1F2440" stroke-width="22"/>
+  <circle cx="550" cy="580" r="270" fill="#FFFDF5" stroke="#1F2440" stroke-width="16"/>
+  <!-- ticks -->
+  <g stroke="#1F2440" stroke-width="16" stroke-linecap="round">
+    <line x1="550" y1="335" x2="550" y2="370"/>
+    <line x1="795" y1="580" x2="760" y2="580"/>
+    <line x1="550" y1="825" x2="550" y2="790"/>
+    <line x1="305" y1="580" x2="340" y2="580"/>
+  </g>
+  <!-- worried brows -->
+  <g stroke="#1F2440" stroke-width="18" stroke-linecap="round">
+    <line x1="400" y1="430" x2="480" y2="405"/>
+    <line x1="700" y1="430" x2="620" y2="405"/>
+  </g>
+  <!-- eyes -->
+  <g fill="#1F2440">
+    <ellipse cx="445" cy="500" rx="40" ry="50"/>
+    <ellipse cx="655" cy="500" rx="40" ry="50"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="458" cy="482" r="14"/>
+    <circle cx="668" cy="482" r="14"/>
+  </g>
+  <!-- hands at 8:59 -->
+  <g stroke="#1F2440" stroke-linecap="round">
+    <line x1="550" y1="580" x2="420" y2="581" stroke-width="26"/>
+    <line x1="550" y1="580" x2="531" y2="395" stroke-width="18"/>
+  </g>
+  <circle cx="550" cy="580" r="22" fill="#F04452" stroke="#1F2440" stroke-width="12"/>
+  <!-- mouth -->
+  <ellipse cx="550" cy="705" rx="42" ry="52" fill="#1F2440"/>
+  <ellipse cx="550" cy="728" rx="24" ry="20" fill="#F04452"/>
+  <!-- sweat drop -->
+  <path d="M905 430 C905 430 850 510 850 548 a55 55 0 0 0 110 0 C960 510 905 430 905 430 Z" fill="#5BC8F5" stroke="#1F2440" stroke-width="16" stroke-linejoin="round"/>
+</svg>
